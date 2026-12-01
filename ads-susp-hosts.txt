@@ -179,10 +179,15 @@ upc.udr.uol.com.br
 bs.uol.com.br
 page-context.uol.com.br
 recommendation.uol.com.br
+collect.recommendation.uol.com.br
+collect.flash.uol.com.br
 mfe.fantascope.uol.com.br
 me.jsuol.com.br
 c.jsuol.com.br
 stc.uol.com
+thumb.mais.uol.com.br
+api.cotacoes.uol.com
+conteudo.imguol.com.br
 
 # [UOL/Estadao]
 ads.estadao.com.br
