@@ -26,6 +26,7 @@ advertise.taboola.com
 am-match.taboola.com
 la-match.taboola.com
 cdn.taboola.com
+api.taboola.com
 ch-match.taboola.com
 match.taboola.com
 us-match.taboola.com
@@ -171,7 +172,7 @@ wekan-65-21-3-200.sslip.io
 www.51.77.62.100.sslip.io
 www.54.206.3.0.sslip.io
 
-# [Subdomínios do UOL]
+# [UOL]
 tm.uol.com.br
 tm.jsuol.com.br
 udr.uol.com.br
@@ -183,3 +184,78 @@ mfe.fantascope.uol.com.br
 me.jsuol.com.br
 c.jsuol.com.br
 stc.uol.com
+
+# [UOL/Estadao]
+ads.estadao.com.br
+adserver.estadao.com.br
+metrics.estadao.com.br
+tags.estadao.com.br
+tm.estadao.com.br
+paywall.estadao.com.br
+dmp.estadao.com.br
+
+# [UOL/Folha]
+ads.folha.uol.com.br
+metrics.folha.uol.com.br
+tm.folha.uol.com.br
+paywall.folha.uol.com.br
+
+# [GLOBO, G1, GE, Gshow]
+ads.globo.com
+admanager.globo.com
+horizon-track.globo.com
+horizon.globo.com
+metrics.globo.com
+telemetry.globo.com
+tags.globo.com
+smetrics.globo.com
+native-ads.globo.com
+globo-ads.globo.com
+banners.globo.com
+pubads.globo.com
+api-ads.globo.com
+aud.globo.com
+dpm.globo.com
+globoid-metrics.globo.com
+cocoon.globo.com
+
+# [Terra]
+ads.terra.com
+ads.terra.com.br
+adserver.terra.com.br
+metrics.terra.com.br
+stats.terra.com.br
+tags.terra.com.br
+trc.terra.com.br
+st.terra.com.br
+banner.terra.com.br
+banners.terra.com.br
+smetrics.terra.com.br
+dmp.terra.com.br
+tracker.terra.com.br
+
+# [R7  Record]
+ads.r7.com
+adserver.r7.com
+metrics.r7.com
+tags.r7.com
+tm.r7.com
+stats.r7.com
+tracker.r7.com
+banners.r7.com
+publicidade.r7.com
+dmp.r7.com
+audience.r7.com
+smetrics.r7.com
+
+# [REDES NATIVAS E SSPs COMUNS EM PORTAIS BR]
+log.outbrain.com
+paid.outbrain.com
+widgets.outbrain.com
+ads.mgmt.com.br
+adserver.ig.com.br
+metrics.ig.com.br
+tags.ig.com.br
+ads.abril.com.br
+metrics.abril.com.br
+tm.abril.com.br
