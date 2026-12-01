@@ -1,7 +1,6 @@
 # [Others Ad-Networks]
 dynamic-standard.com
 goabeefoad.com
-
 elb.the-ozone-project.com
 services.digitaleast.mobi
 b1sync.outbrain.com
